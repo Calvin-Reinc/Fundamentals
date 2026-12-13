@@ -7,7 +7,7 @@ Languages: HTML, CSS
  - Topics Covered:
     Basic web page structure and styling
 
-Demo: konyana.me/OldPortfolio
+Demo: https://konyana.me/OldPortfolio
 
 Projects and file structure:
 
