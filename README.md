@@ -6,7 +6,38 @@ Web Design
 Languages: HTML, CSS
  - Topics Covered:
     Basic web page structure and styling
-  
+
+Projects and file structure:
+
+```text
+Web design/
+├── personalPorfolio/       # Personal Portfolio
+│   ├── index.html
+│   └── styles.css
+├── productPage/            # Product Page
+│   ├── index.html
+│   ├── logo_1.svg
+│   ├── readMe.txt
+│   └── styles.css
+├── surveyForm/             # Survey Form
+│   ├── ReadMe.txt
+│   ├── image.jpg
+│   ├── index.html
+│   └── styles.css
+├── technicalDoc/           # Technical Documentation
+│   ├── ReadMe.txt
+│   ├── index.html
+│   ├── logo.jpg
+│   ├── logo.png
+│   └── styles.css
+└── tributePage/            # Tribute Page
+    ├── ReadMe.txt
+    ├── image.jpg
+    ├── image.png
+    ├── index.html
+    └── styles.css
+```
+
 Getting Started
    Clone the repository:
     git clone https://github.com/Calvin-Reinc/Fundamentals.git
